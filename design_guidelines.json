@@ -1,0 +1,125 @@
+{
+  "theme": "light",
+  "archetype": "1 (Organic & Earthy)",
+  "brand_name": "MediConnect",
+  "emotional_tone": "Warm, calming, trustworthy, structured but organic. Banish all 'clinical blue' and sterile gradients.",
+  "colors": {
+    "background_base": "#F9F8F6",
+    "background_surface": "#FFFFFF",
+    "background_elevated": "#F2EFEB",
+    "text_primary": "#2C3D2A",
+    "text_secondary": "#5C6A5A",
+    "primary_brand": "#2D4A22",
+    "primary_hover": "#1E3316",
+    "accent_action": "#D96C4E",
+    "accent_hover": "#C05A3D",
+    "soft_sage": "#C2D5C4",
+    "golden_warmth": "#EAB308",
+    "border_subtle": "#E5E3DC"
+  },
+  "typography": {
+    "heading_font": "Cabinet Grotesk",
+    "body_font": "Manrope",
+    "font_weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 800
+    },
+    "hierarchy": {
+      "h1": "text-5xl lg:text-6xl tracking-tight font-bold",
+      "h2": "text-3xl lg:text-4xl tracking-tight font-bold",
+      "h3": "text-2xl font-semibold",
+      "h4": "text-xl font-semibold",
+      "body": "text-base leading-relaxed font-regular",
+      "label": "text-xs tracking-[0.2em] uppercase font-bold text-text_secondary"
+    }
+  },
+  "spacing_and_layout": {
+    "container_padding": "p-6 sm:p-8 lg:p-12",
+    "gap_strategy": {
+      "bento_grid": "gap-6 md:gap-8",
+      "list_items": "gap-4"
+    },
+    "border_radius": {
+      "cards": "rounded-[24px]",
+      "buttons": "rounded-full",
+      "inputs": "rounded-[12px]",
+      "pills": "rounded-full"
+    },
+    "shadows": {
+      "ambient": "shadow-[0_8px_30px_rgb(44,61,42,0.04)]",
+      "elevated": "shadow-[0_20px_40px_rgb(44,61,42,0.08)]",
+      "glass": "shadow-[0_8px_32px_rgba(45,74,34,0.06)]"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#D96C4E] hover:bg-[#C05A3D] text-white rounded-full px-8 py-4 font-semibold transition-transform duration-300 hover:-translate-y-1",
+      "secondary": "bg-[#2D4A22] hover:bg-[#1E3316] text-white rounded-full px-8 py-4 font-semibold transition-transform duration-300 hover:-translate-y-1",
+      "outline": "border border-[#2D4A22] text-[#2D4A22] hover:bg-[#F2EFEB] rounded-full px-8 py-4 font-semibold transition-colors"
+    },
+    "cards": {
+      "base": "bg-white border border-[#E5E3DC] rounded-[24px] p-8 shadow-[0_8px_30px_rgb(44,61,42,0.04)] transition-all duration-300 hover:shadow-[0_20px_40px_rgb(44,61,42,0.08)]",
+      "glass": "bg-white/70 backdrop-blur-2xl border border-white/40 rounded-[24px] p-8"
+    },
+    "navigation": {
+      "header": "fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl border-b border-[#E5E3DC] transition-all duration-300"
+    },
+    "inputs": {
+      "base": "w-full bg-[#F9F8F6] border border-[#E5E3DC] rounded-[12px] px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#C2D5C4] focus:border-[#2D4A22] text-[#2C3D2A] transition-all"
+    }
+  },
+  "micro_interactions": {
+    "hover_state": "Slight lift (-translate-y-1) and ambient shadow increase on cards.",
+    "button_press": "Scale down (scale-95) active state.",
+    "page_transition": "Fade in with a slight upward translation using Framer Motion (opacity 0 -> 1, y: 20 -> 0)."
+  },
+  "iconography": {
+    "library": "@phosphor-icons/react",
+    "style": "Duotone or Light weight for a premium, airy feel."
+  },
+  "media": {
+    "images": [
+      {
+        "category": "hero_background",
+        "description": "Abstract organic 3d shapes in soft sage green and bone white.",
+        "url": "https://static.prod-images.emergentagent.com/jobs/4d7fc6b3-2f62-43db-8d71-a02b05f68959/images/3c1518a5ae4be5beb43ef65f7a5d66e9c634583d00a5974803626fa5fe623063.png"
+      },
+      {
+        "category": "ai_symptom_visual",
+        "description": "Minimalist 3d illustration of a glowing stylized medical concept in frosted glass.",
+        "url": "https://static.prod-images.emergentagent.com/jobs/4d7fc6b3-2f62-43db-8d71-a02b05f68959/images/4e513c6839eb1564e249ddb9ccb612fd1663d163ac72b1fcad809ab1ddde3e38.png"
+      },
+      {
+        "category": "doctor_portrait_1",
+        "description": "Smiling doctor wearing glasses and stethoscope.",
+        "url": "https://images.unsplash.com/photo-1758691463393-a2aa9900af8a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwzfHxmcmllbmRseSUyMGRvY3RvciUyMHBvcnRyYWl0fGVufDB8fHx8MTc3NzcxNDY5Nnww&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "category": "doctor_portrait_2",
+        "description": "A man with a stethoscope on his neck.",
+        "url": "https://images.unsplash.com/photo-1678940805950-73f2127f9d4e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwyfHxmcmllbmRseSUyMGRvY3RvciUyMHBvcnRyYWl0fGVufDB8fHx8MTc3NzcxNDY5Nnww&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "category": "medicine_bottle",
+        "description": "Medicine bottle minimal.",
+        "url": "https://images.unsplash.com/photo-1633171036157-78d53387fdc0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwxfHxtZWRpY2luZSUyMGJvdHRsZSUyMG1pbmltYWx8ZW58MHx8fHwxNzc3NzE0Njk2fDA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "category": "laboratory_test",
+        "description": "Beakers with liquid / lab test.",
+        "url": "https://images.unsplash.com/photo-1656337426953-554b8e5b50f5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwxfHxsYWJvcmF0b3J5JTIwdGVzdCUyMHR1YmV8ZW58MHx8fHwxNzc3NzE0Njk2fDA&ixlib=rb-4.1.0&q=85"
+      }
+    ]
+  },
+  "page_specific_instructions": {
+    "landing_page": "Use the hero_background image heavily faded (opacity-20) behind the main hero text. The AI Symptom Checker input should feel like a 'magic search bar'—large, centrally placed, with the ai_symptom_visual floating elegantly beside or above it.",
+    "dashboard": "Follow 'Control Room' grid layout but with Organic spacing (gap-6 or gap-8). Use the bento box design. Data widgets should have pure white backgrounds (#FFFFFF) against the bone white (#F9F8F6) page background. DO NOT USE TEAL OR BLUE.",
+    "doctors_directory": "Doctor cards must not look like generic e-commerce listings. Use rounded-2xl images, emphasize their specialty with the 'label' typography style, and use the soft_sage color for rating/availability badges.",
+    "video_consultation": "The video UI should be framed like a portrait rather than a stark sterile box. Use glassmorphism for the overlay controls (bg-black/60 backdrop-blur-xl) ensuring icons are pure white for contrast.",
+    "pharmacy_shop": "Clean, bento-style product grid. The 'Add to Cart' buttons should use the accent_action color (Terracotta) for high visibility against the clinical products."
+  },
+  "testing": "All interactive and key informational elements MUST include a data-testid attribute in kebab-case. E.g. data-testid='book-appointment-button'."
+}
